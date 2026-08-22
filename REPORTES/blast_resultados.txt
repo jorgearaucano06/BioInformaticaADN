@@ -1,0 +1,63 @@
+BLAST Results for Labeo sp. consenso R1 (301 bp)
+======================================================================
+
+Hit #1
+  Title: Labeo rohita voucher DSPMU_ZOO_WR_SG small subunit ribosomal RNA gene, partial sequence
+  Accession: PP296552
+  Identity: 100.0%
+  E-value: 4.0e-150
+
+Hit #2
+  Title: Labeo sp. voucher DSPMU_ZOO_HRC_SG2 small subunit ribosomal RNA gene, partial sequence
+  Accession: PP296690
+  Identity: 100.0%
+  E-value: 4.0e-150
+
+Hit #3
+  Title: Cirrhinus sp. voucher DSPMU_ZOO_HM_SG small subunit ribosomal RNA gene, partial sequence
+  Accession: PP439496
+  Identity: 100.0%
+  E-value: 4.0e-150
+
+Hit #4
+  Title: Labeo sp. voucher DSPMU_ZOO_HRC_SG small subunit ribosomal RNA gene, partial sequence
+  Accession: PP296553
+  Identity: 100.0%
+  E-value: 4.0e-150
+
+Hit #5
+  Title: Labeo rohita voucher Lr11 CG-NBFGR-LKO 18S ribosomal RNA gene, partial sequence
+  Accession: GU967674
+  Identity: 100.0%
+  E-value: 4.0e-150
+
+Hit #6
+  Title: Cirrhinus sp. voucher DSPMU_ZOO_HM_SG small subunit ribosomal RNA gene, partial sequence
+  Accession: PP439492
+  Identity: 100.0%
+  E-value: 4.0e-150
+
+Hit #7
+  Title: Cirrhinus sp. voucher DSPMU_ZOO_HM_SG small subunit ribosomal RNA gene, partial sequence
+  Accession: PP439491
+  Identity: 100.0%
+  E-value: 4.0e-150
+
+Hit #8
+  Title: Cirrhinus sp. voucher DSPMU_ZOO_HM_SG small subunit ribosomal RNA gene, partial sequence
+  Accession: PP439488
+  Identity: 100.0%
+  E-value: 4.0e-150
+
+Hit #9
+  Title: Labeo catla voucher DSPMU_ZOO_WC_SG small subunit ribosomal RNA gene, partial sequence
+  Accession: PP296554
+  Identity: 99.7%
+  E-value: 1.7e-148
+
+Hit #10
+  Title: Cirrhinus mrigala voucher Cm06 CG-NBFGR-LKO 18S ribosomal RNA gene, partial sequence
+  Accession: GU967675
+  Identity: 99.7%
+  E-value: 1.7e-148
+

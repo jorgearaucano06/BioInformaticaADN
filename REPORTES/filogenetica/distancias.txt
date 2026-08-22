@@ -1,0 +1,23 @@
+Analisis Filogenetico con Bootstrap (1000 replicas)
+============================================================
+
+Referencia: GU967674.1 Labeo rohita
+Metodo: UPGMA con bootstrap
+
+Distancias (menor = mas relacionado):
+
+  0.0316 | GU967675.1 Cirrhinus mrigala
+  0.3621 | PP296690.1 Labeo sp.
+  0.3698 | PP296554.1 Labeo catla
+  0.3873 | PP296553.1 Labeo sp.
+  0.3899 | PP296552.1 Labeo rohita
+  0.4797 | PP439491.1 Cirrhinus sp.
+  0.6202 | PP439488.1 Cirrhinus sp.
+  0.6675 | PP439492.1 Cirrhinus sp.
+  0.6705 | PP439496.1 Cirrhinus sp.
+
+Bootstrap:
+
+  0.0% | PP296554.1 Labeo catla + PP296552.1 Labeo rohita + PP296690.1 Labeo sp. + PP296553.1 Labeo sp.
+  0.0% | PP296552.1 Labeo rohita + PP296553.1 Labeo sp.
+  0.0% | GU967674.1 Labeo rohita + GU967675.1 Cirrhinus mrigala

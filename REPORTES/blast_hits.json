@@ -1,0 +1,56 @@
+{
+  "query_id": "GU967674.1",
+  "query_descripcion": "Labeo rohita 18S rRNA gene - verificada por pipeline de ensamblaje",
+  "hits": [
+    {
+      "accession": "PP296552",
+      "identidad": 100.0,
+      "titulo": "Labeo rohita voucher DSPMU_ZOO_WR_SG small subunit ribosomal RNA gene, partial sequence"
+    },
+    {
+      "accession": "PP296690",
+      "identidad": 100.0,
+      "titulo": "Labeo sp. voucher DSPMU_ZOO_HRC_SG2 small subunit ribosomal RNA gene, partial sequence"
+    },
+    {
+      "accession": "PP439496",
+      "identidad": 100.0,
+      "titulo": "Cirrhinus sp. voucher DSPMU_ZOO_HM_SG small subunit ribosomal RNA gene, partial sequence"
+    },
+    {
+      "accession": "PP296553",
+      "identidad": 100.0,
+      "titulo": "Labeo sp. voucher DSPMU_ZOO_HRC_SG small subunit ribosomal RNA gene, partial sequence"
+    },
+    {
+      "accession": "GU967674",
+      "identidad": 100.0,
+      "titulo": "Labeo rohita voucher Lr11 CG-NBFGR-LKO 18S ribosomal RNA gene, partial sequence"
+    },
+    {
+      "accession": "PP439492",
+      "identidad": 100.0,
+      "titulo": "Cirrhinus sp. voucher DSPMU_ZOO_HM_SG small subunit ribosomal RNA gene, partial sequence"
+    },
+    {
+      "accession": "PP439491",
+      "identidad": 100.0,
+      "titulo": "Cirrhinus sp. voucher DSPMU_ZOO_HM_SG small subunit ribosomal RNA gene, partial sequence"
+    },
+    {
+      "accession": "PP439488",
+      "identidad": 100.0,
+      "titulo": "Cirrhinus sp. voucher DSPMU_ZOO_HM_SG small subunit ribosomal RNA gene, partial sequence"
+    },
+    {
+      "accession": "PP296554",
+      "identidad": 99.7,
+      "titulo": "Labeo catla voucher DSPMU_ZOO_WC_SG small subunit ribosomal RNA gene, partial sequence"
+    },
+    {
+      "accession": "GU967675",
+      "identidad": 99.7,
+      "titulo": "Cirrhinus mrigala voucher Cm06 CG-NBFGR-LKO 18S ribosomal RNA gene, partial sequence"
+    }
+  ]
+}

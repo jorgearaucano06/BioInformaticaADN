@@ -1,0 +1,84 @@
+{
+  "fecha": "2026-08-20 18:45:11",
+  "archivos": [
+    "SRR13558497_1.fastq.gz",
+    "SRR13558497_2.fastq.gz"
+  ],
+  "duracion_segundos": 9.6,
+  "qc_antes": [
+    {
+      "archivo": "SRR13558497_1.fastq.gz",
+      "total_lecturas": 9614,
+      "total_bases": 2893733,
+      "longitud_min": 298,
+      "longitud_max": 301,
+      "longitud_promedio": 300.9915747867693,
+      "calidad_promedio": 28.61454502539966,
+      "contenido_gc": 57.56707727922152,
+      "lecturas_q30_pct": 34.78260869565217
+    },
+    {
+      "archivo": "SRR13558497_2.fastq.gz",
+      "total_lecturas": 9614,
+      "total_bases": 2864765,
+      "longitud_min": 104,
+      "longitud_max": 301,
+      "longitud_promedio": 297.97846889952154,
+      "calidad_promedio": 17.946345247281602,
+      "contenido_gc": 53.75944073528579,
+      "lecturas_q30_pct": 0.0
+    }
+  ],
+  "limpieza": [
+    {
+      "archivo": "SRR13558497_1.fastq.gz",
+      "total": 9614,
+      "conservadas": 9607,
+      "pct_conservadas": 99.92718951529021,
+      "bases_antes": 2893733,
+      "bases_despues": 2716939,
+      "descartadas_por": {
+        "longitud": 0,
+        "N_excesivas": 7,
+        "calidad_baja": 0
+      }
+    },
+    {
+      "archivo": "SRR13558497_2.fastq.gz",
+      "total": 9614,
+      "conservadas": 5418,
+      "pct_conservadas": 56.355315165383814,
+      "bases_antes": 2864765,
+      "bases_despues": 962937,
+      "descartadas_por": {
+        "longitud": 0,
+        "N_excesivas": 4195,
+        "calidad_baja": 1
+      }
+    }
+  ],
+  "qc_despues": [
+    {
+      "archivo": "SRR13558497_1_limpio.fastq.gz",
+      "total_lecturas": 9607,
+      "total_bases": 2716939,
+      "longitud_min": 117,
+      "longitud_max": 301,
+      "longitud_promedio": 282.8082648069116,
+      "calidad_promedio": 29.60119320857659,
+      "contenido_gc": 57.10743673978023,
+      "lecturas_q30_pct": 50.03643176850213
+    },
+    {
+      "archivo": "SRR13558497_2_limpio.fastq.gz",
+      "total_lecturas": 5418,
+      "total_bases": 962937,
+      "longitud_min": 84,
+      "longitud_max": 301,
+      "longitud_promedio": 177.72923588039868,
+      "calidad_promedio": 23.163311884506154,
+      "contenido_gc": 56.32954988017418,
+      "lecturas_q30_pct": 0.03691399040236249
+    }
+  ]
+}

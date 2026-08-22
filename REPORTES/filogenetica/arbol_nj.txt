@@ -1,0 +1,13 @@
+Arbol Neighbor-Joining
+============================================================
+
+Uniones (de hojas a raiz):
+
+  Union 1:
+    MT302590.1 Myxobolus mineirus (d=0.2593)
+    AB873006.1 Myxobolus marumotoi (d=0.2619)
+
+  Union 2:
+    AB469992.1 Myxobolus arcticus (d=0.1602)
+    nodo_3 (d=0.1602)
+

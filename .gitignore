@@ -1,0 +1,19 @@
+# Datos crudos pesados (se re-descargan con 00_descargar_datos.py)
+DATA/SRR13558497_*.fastq.gz
+
+# Resultados intermedios que se regeneran
+RESULTADOS/02_limpio/
+RESULTADOS/04_fasta_final/
+
+# Modelo ML serializado (se regenera con 10_clasificador_ml.py)
+RESULTADOS/clasificador_ml/*.joblib
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE / herramientas
+.claude/
+nul

@@ -1,0 +1,37 @@
+============================================================
+REPORTE DE CLASIFICACION ML - Especies por ADN (18S rRNA)
+============================================================
+
+Mejor modelo seleccionado: Random Forest
+
+Comparacion de modelos (validacion cruzada):
+  Random Forest       : accuracy = 0.9667 (+/- 0.0111)
+  SVM                 : accuracy = 0.9667 (+/- 0.0111)
+
+Reporte de clasificacion:
+              precision    recall  f1-score   support
+
+      Channa       1.00      1.00      1.00        15
+   Cirrhinus       1.00      1.00      1.00         1
+     Clarias       1.00      1.00      1.00        15
+    Cyprinus       1.00      1.00      1.00         8
+       Labeo       1.00      1.00      1.00         6
+Oncorhynchus       1.00      1.00      1.00        15
+ Oreochromis       1.00      1.00      1.00        15
+       Salmo       1.00      1.00      1.00        15
+
+    accuracy                           1.00        90
+   macro avg       1.00      1.00      1.00        90
+weighted avg       1.00      1.00      1.00        90
+
+
+Configuracion:
+  generos: ['Labeo', 'Cirrhinus', 'Cyprinus', 'Oncorhynchus', 'Salmo', 'Oreochromis', 'Clarias', 'Channa']
+  secuencias_por_genero: 15
+  gen_busqueda: 18S rRNA
+  k_mers: [3, 4]
+  rf_arboles: 200
+  svm_kernel: rbf
+  umbral_confianza: 0.6
+  umbral_ambiguedad: 0.2
+  cv_folds: 5
